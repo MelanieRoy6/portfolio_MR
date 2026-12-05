@@ -77,4 +77,50 @@ export const projects: Project[] = [
       role: 'Testing and development',
     },
   },
+  {
+    id: 'bigorneaux-party',
+    name: 'Bigorneaux Party',
+    context: 'Site web',
+    description:
+      "Site d'un événement annuel entre amis, à l'esprit déjanté : olympiades, muscadet et célèbre crachat de bigorneau. Pages publiques (présentation, FAQ, formulaire d'inscription) et espace réservé aux organisateurs avec connexion, pour gérer l'événement. Design responsive, pensé pour le smartphone.",
+    role: 'Conception, design et développement',
+    tech: ['Angular', 'TypeScript', 'Supabase', 'Brevo'],
+    categories: ['perso'],
+    links: [{ label: 'Voir le site', url: 'https://bigorneau-party.vercel.app/' }],
+    images: [
+      { src: '/projects/bigorneaux-accueil.jpg', alt: "Page d'accueil du site Bigorneaux Party : affiche illustrée du passage du Gois, date et lieu de l'événement", fit: 'contain' },
+      { src: '/projects/bigorneaux-faq.jpg', alt: 'Page FAQ du site, sur fond orange, avec une mascotte escargot qui réfléchit', fit: 'contain' },
+      { src: '/projects/bigorneaux-inscription.jpg', alt: "Formulaire d'inscription à l'événement avec la mascotte escargot", fit: 'contain' },
+    ],
+    en: {
+      context: 'Website',
+      description:
+        'Website for a quirky annual get-together among friends: games, local wine and the famous winkle-spitting contest. Public pages (presentation, FAQ, sign-up form) and an organisers-only area with login to run the event. Responsive, designed with smartphones in mind.',
+      role: 'Concept, design and development',
+    },
+  },
+  {
+    id: 'art-eric',
+    name: 'Site vitrine d’un artiste peintre',
+    context: 'Site web · FR / EN',
+    description:
+      "Site vitrine pour un artiste peintre franco-américain : accueil avec ses toiles, galerie d'œuvres, biographie et contact. Site bilingue, avec une identité typographique élégante et des animations soignées.",
+    role: 'Conception, design et développement',
+    tech: ['HTML', 'CSS', 'JavaScript'],
+    categories: ['perso'],
+    links: [{ label: 'Voir le site', url: 'https://art-eric.vercel.app/' }],
+    logo: { src: '/projects/eric-logo.png', alt: 'Logo Eric Roy — Abstract Art' },
+    images: [
+      { src: '/projects/eric-accueil.jpg', alt: "Page d'accueil du site : titre « From France to America, abstraction as the only homeland » et une toile colorée accrochée au mur", fit: 'contain' },
+      { src: '/projects/eric-galerie.jpg', alt: "Galerie d'œuvres : trois toiles abstraites avec leur titre et leur technique", fit: 'contain' },
+      { src: '/projects/eric-biographie.jpg', alt: "Page biographie : portrait en noir et blanc de l'artiste et texte de présentation", fit: 'contain' },
+    ],
+    en: {
+      name: 'Showcase website for a painter',
+      context: 'Website · FR / EN',
+      description:
+        'Showcase website for a Franco-American painter: a home page with his canvases, a gallery of works, a biography and a contact page. Bilingual, with an elegant typographic identity and polished animations.',
+      role: 'Concept, design and development',
+    },
+  },
 ];
